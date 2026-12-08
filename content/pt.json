@@ -1,0 +1,665 @@
+{
+  "meta": {
+    "lang": "pt-BR",
+    "title": "Aurea Partners — Gerando valor através de ativos imobiliários",
+    "description": "Aurea Partners: desenvolvimento imobiliário em data centers (powered land), galpões logísticos e edifícios corporativos. Mais de 35 anos e 7,4 milhões de m² desenvolvidos pelos sócios.",
+    "lang_switch_label": "EN",
+    "lang_switch_href": "/en/index.html"
+  },
+  "nav": [
+    {
+      "id": "quem-somos",
+      "label": "Quem somos"
+    },
+    {
+      "id": "areas",
+      "label": "Áreas de atuação"
+    },
+    {
+      "id": "grupo",
+      "label": "O grupo"
+    },
+    {
+      "id": "track-record",
+      "label": "Projetos-chave"
+    },
+    {
+      "id": "socios",
+      "label": "Sócios"
+    },
+    {
+      "id": "midia",
+      "label": "Na mídia"
+    },
+    {
+      "id": "contato",
+      "label": "Contato"
+    }
+  ],
+  "hero": {
+    "name": "Aurea Partners",
+    "tagline": "Gerando valor através de ativos imobiliários.",
+    "sectors": "Data centers · Logística · Corporativo"
+  },
+  "numbers": {
+    "items": [
+      {
+        "value": "35+",
+        "unit": "anos",
+        "label": "Experiência",
+        "desc": "de atuação conjunta dos sócios em engenharia, construção e desenvolvimento imobiliário"
+      },
+      {
+        "value": "7,4",
+        "unit": "mi m²",
+        "label": "Área desenvolvida",
+        "desc": "em galpões logísticos, plantas industriais e edifícios corporativos"
+      },
+      {
+        "value": "1",
+        "unit": "GW",
+        "label": "Data centers",
+        "desc": "de energia vendidos, distribuídos em 4 pareceres de acesso"
+      },
+      {
+        "value": "R$ 9+",
+        "unit": "bi",
+        "label": "Vendas combinadas",
+        "desc": "em vendas combinadas nos projetos originados e desenvolvidos pelos sócios"
+      }
+    ],
+    "note": "Números consolidados da trajetória dos sócios."
+  },
+  "about": {
+    "kicker": "",
+    "title": "Quem somos",
+    "lead": "A Aurea Partners desenvolve data centers, galpões logísticos e edifícios corporativos. Identificamos a vocação de cada terreno, estruturamos o projeto e entregamos o ativo com engenharia própria.",
+    "what_title": "O que fazemos",
+    "what": [
+      {
+        "title": "Transformamos terreno em produto",
+        "text": "Identificamos a vocação de cada área e aplicamos nosso know-how para adequá-la, estruturá-la e convertê-la em um ativo com viabilidade comercial."
+      },
+      {
+        "title": "Resolvemos o que for preciso na estruturação",
+        "text": "Aprovações, infraestrutura, regulação, engenharia e desenho societário e financeiro: assumimos a complexidade que separa um terreno de um deal viável."
+      },
+      {
+        "title": "Executamos com engenharia própria",
+        "text": "Mais de 30 anos construindo e incorporando: a mesma equipe que estrutura o ativo é a que o entrega."
+      },
+      {
+        "title": "Monetizamos com o parceiro certo",
+        "text": "Venda do ativo pronto, built-to-suit, locação ou parceria com investidor institucional. A estrutura se adapta ao produto e ao momento de mercado."
+      }
+    ],
+    "how_kicker": "",
+    "how_title": "Como atuamos",
+    "how": [
+      {
+        "title": "Originação",
+        "text": "Identificamos terrenos com potencial e a vocação que maximiza o seu valor."
+      },
+      {
+        "title": "Vocação e viabilidade",
+        "text": "Definimos o produto e validamos a viabilidade técnica, regulatória e comercial."
+      },
+      {
+        "title": "Estruturação",
+        "text": "Aprovações, infraestrutura, capital e desenho societário: resolvemos o que for preciso para transformar o terreno em um deal viável."
+      },
+      {
+        "title": "Desenvolvimento",
+        "text": "Projeto, engenharia e construção com equipe própria, do canteiro à entrega."
+      },
+      {
+        "title": "Monetização",
+        "text": "Venda, locação ou parceria, conforme o ativo e o momento de mercado."
+      }
+    ]
+  },
+  "sectors": {
+    "kicker": "",
+    "title": "Áreas de atuação",
+    "items": [
+      {
+        "key": "data-center",
+        "title": "Data centers",
+        "text": "Powered land: sites com energia, acesso à rede de transmissão e licenças resolvidos, prontos para construir. Já vendemos 1 GW de energia, distribuído em 4 pareceres de acesso.",
+        "img": "/assets/img/cases/dc-santana-01.jpg"
+      },
+      {
+        "key": "logistica",
+        "title": "Galpões logísticos",
+        "text": "Parques logísticos e galpões built-to-suit para investidores institucionais e ocupantes como GLP, Prologis, Kinea, Pátria e Tetra Pak. Mais de 7 milhões de m² desenvolvidos pelos sócios.",
+        "img": "/assets/img/cases/glp-guarulhos-aerial.jpg"
+      },
+      {
+        "key": "corporativo",
+        "title": "Edifícios corporativos",
+        "text": "Torres AAA incorporadas e construídas pelos sócios em diferentes estados do Brasil, de São Paulo e Campinas ao Rio de Janeiro.",
+        "img": "/assets/img/cases/sky-galleria.jpg"
+      }
+    ]
+  },
+  "group": {
+    "kicker": "",
+    "title": "O grupo",
+    "lead": "A Aurea Partners se formou da junção das empresas dos sócios, combinando um track record conjunto de mais de 35 anos de mercado em uma única plataforma de desenvolvimento imobiliário.",
+    "parent": {
+      "name": "Aurea Partners",
+      "text": "35+ anos de track record conjunto dos sócios"
+    },
+    "segments": [
+      {
+        "sector": "Logística",
+        "key": "logistica",
+        "text": "Parques logísticos, galpões e built-to-suit para investidores institucionais e ocupantes."
+      },
+      {
+        "sector": "Edifícios corporativos",
+        "key": "corporativo",
+        "text": "Incorporação e construção de torres corporativas de alto padrão."
+      },
+      {
+        "sector": "Data centers",
+        "key": "data-center",
+        "text": "Powered land: sites com energia, acesso à rede e licenças resolvidos, prontos para construir."
+      }
+    ],
+    "companies_label": "Empresas do grupo",
+    "companies": [
+      {
+        "name": "PIB",
+        "logo": "/assets/img/logos/org-pib.png"
+      },
+      {
+        "name": "Ritz",
+        "logo": "/assets/img/logos/org-ritz.png"
+      },
+      {
+        "name": "Aurea Asset",
+        "logo": "/assets/img/logos/org-aurea-asset.png"
+      }
+    ],
+    "affiliates_label": "Empresas afiliadas",
+    "affiliates": [
+      {
+        "name": "Stud Construtora",
+        "logo": "/assets/img/logos/org-stud.png"
+      }
+    ],
+    "note": "A Aurea se separou da Finvest e dá continuidade aos negócios com os mesmos sócios."
+  },
+  "cases": {
+    "kicker": "",
+    "title": "Projetos-chave",
+    "lead": "Uma seleção de projetos representativos dos sócios em data centers, logística, industrial e corporativo. Em cada projeto, a originação, o desenvolvimento ou a construção foram nossos; as empresas indicadas são os clientes ou parceiros para quem ou com quem o projeto foi feito.",
+    "filter_all": "Todos",
+    "filters": [
+      {
+        "key": "data-center",
+        "label": "Data centers"
+      },
+      {
+        "key": "logistica",
+        "label": "Logística"
+      },
+      {
+        "key": "industrial",
+        "label": "Industrial"
+      },
+      {
+        "key": "corporativo",
+        "label": "Corporativo"
+      }
+    ],
+    "labels": {
+      "scale": "Escala",
+      "partner": "Contraparte",
+      "role": "Nosso papel"
+    },
+    "items": [
+      {
+        "name": "DC Santana 01",
+        "cat": "data-center",
+        "place": "Santana de Parnaíba, SP",
+        "scale": "200 MW · 153 mil m² de terreno · 230 kV",
+        "partner": "Tecto Data Centers",
+        "role": "Desenvolvimento e venda",
+        "img": "/assets/img/cases/dc-santana-01.jpg",
+        "logo": "",
+        "featured": true,
+        "text": "Terreno eletrificado para data center hyperscale na Cloud Zone da Região Metropolitana de São Paulo. À época, o segundo maior projeto de data center do Brasil. Todas as licenças, aprovações e o acesso à infraestrutura de energia resolvidos em cerca de dois anos: início em 2023, venda efetiva no 4º trimestre de 2024. Ativo entregue com parecer de acesso, CUST e garantias transferidos ao comprador.",
+        "rel": "Comprador"
+      },
+      {
+        "name": "Sumaré, SPEs de energia",
+        "cat": "data-center",
+        "place": "Sumaré, SP",
+        "scale": "800 MW · 3 pareceres de acesso (300, 300 e 200 MW)",
+        "partner": "",
+        "role": "Venda das SPEs de energia",
+        "img": "/assets/img/cases/sumare.jpg",
+        "logo": "",
+        "featured": true,
+        "text": "Maior cluster de pareceres de acesso do país, junto à subestação de Sumaré, na Cloud Zone de Campinas. Conexão direta na rede de transmissão, acesso garantido na transição para o PNAST e terreno sob controle exclusivo com zoneamento compatível. A camada de energia foi vendida isoladamente, em cerca de dois anos da originação à assinatura.",
+        "rel": ""
+      },
+      {
+        "name": "GLP Guarulhos I",
+        "cat": "logistica",
+        "place": "Guarulhos, SP",
+        "scale": "426 mil m² construídos · 1,2 mi m² de terreno",
+        "partner": "GLP",
+        "role": "Originação e desenvolvimento",
+        "img": "/assets/img/cases/glp-guarulhos-i.jpg",
+        "logo": "/assets/img/logos/glp.jpg",
+        "featured": true,
+        "text": "Originado para a família Succar, depois Prosperitas, hoje GLP.",
+        "rel": "Cliente"
+      },
+      {
+        "name": "GLP Guarulhos II",
+        "cat": "logistica",
+        "place": "Guarulhos, SP",
+        "scale": "514 mil m² construídos · 1,2 mi m² de terreno",
+        "partner": "GLP",
+        "role": "Originação e desenvolvimento",
+        "img": "/assets/img/cases/glp-guarulhos-ii.jpg",
+        "logo": "/assets/img/logos/glp.jpg",
+        "featured": true,
+        "text": "Originação e assessoria de desenvolvimento para a GLP, do terreno ao parque em operação.",
+        "rel": "Cliente"
+      },
+      {
+        "name": "GLP Campinas",
+        "cat": "logistica",
+        "place": "Campinas, SP",
+        "scale": "182 mil m² construídos · 460 mil m² de terreno",
+        "partner": "GLP",
+        "role": "Originação e desenvolvimento",
+        "img": "/assets/img/cases/glp-campinas.jpg",
+        "logo": "/assets/img/logos/glp.jpg",
+        "featured": true,
+        "text": "Parque logístico e industrial originado para a Prosperitas, hoje GLP.",
+        "rel": "Cliente"
+      },
+      {
+        "name": "LOGRA São Bernardo (antiga Ford)",
+        "cat": "logistica",
+        "place": "São Bernardo do Campo, SP",
+        "scale": "~517 mil m² construídos · 1,08 mi m² de terreno",
+        "partner": "BTG Pactual · Credit Suisse",
+        "role": "Aquisição, estruturação e venda",
+        "img": "/assets/img/cases/logra-sbc.jpg",
+        "logo": "/assets/img/logos/btg.jpg",
+        "featured": true,
+        "text": "Reconversão da antiga fábrica da Ford em parque logístico e industrial. Aquisição, estruturação e venda em três anos, com BTG Pactual e Credit Suisse como parceiros.",
+        "rel": "Parceiros"
+      },
+      {
+        "name": "Prologis Araçariguama",
+        "cat": "logistica",
+        "place": "Araçariguama, SP",
+        "scale": "154 mil m² (BTS Pernambucanas + especulativo)",
+        "partner": "Prologis",
+        "role": "Construção Tilt-Up",
+        "img": "/assets/img/cases/prologis-aracariguama.jpg",
+        "logo": "/assets/img/logos/prologis.jpg",
+        "featured": true,
+        "text": "BTS de 99.471 m² em painéis Tilt-Up, piso para 5 a 8 tf/m², e galpão especulativo de 54.488 m² com certificação LEED.",
+        "rel": "Cliente"
+      },
+      {
+        "name": "K-Log Guarulhos",
+        "cat": "logistica",
+        "place": "Guarulhos, SP",
+        "scale": "98 mil m² construídos · 154 mil m² de terreno",
+        "partner": "Kinea",
+        "role": "Originação e desenvolvimento",
+        "img": "/assets/img/cases/k-log-guarulhos.jpg",
+        "logo": "/assets/img/logos/kinea.jpg",
+        "featured": true,
+        "text": "Parque logístico e industrial originado e desenvolvido para a Kinea.",
+        "rel": "Cliente"
+      },
+      {
+        "name": "Aurea Extrema I",
+        "cat": "logistica",
+        "place": "Extrema, MG",
+        "scale": "96 mil m² construídos · 260 mil m² de terreno",
+        "partner": "Modal · Cy.Capital",
+        "role": "Desenvolvimento",
+        "img": "/assets/img/cases/aurea-extrema-i.jpg",
+        "logo": "/assets/img/logos/modal.jpg",
+        "featured": true,
+        "text": "Centro de distribuição no principal polo logístico do sul de Minas, desenvolvido pela Aurea Asset com Modal e Cy.Capital.",
+        "rel": "Parceiros"
+      },
+      {
+        "name": "Aurea Dutra 213",
+        "cat": "logistica",
+        "place": "Guarulhos, SP",
+        "scale": "43 mil m² construídos · 74 mil m² de terreno",
+        "partner": "Modal · Cy.Capital",
+        "role": "Desenvolvimento",
+        "img": "/assets/img/cases/aurea-dutra-213.jpg",
+        "logo": "/assets/img/logos/modal.jpg",
+        "featured": true,
+        "text": "Centro de distribuição na Via Dutra, km 213, desenvolvido pela Aurea Asset com Modal e Cy.Capital.",
+        "rel": "Parceiros"
+      },
+      {
+        "name": "Botinha GRU",
+        "cat": "logistica",
+        "place": "Guarulhos, SP",
+        "scale": "37 mil m² construídos · 109 mil m² de terreno",
+        "partner": "Monto",
+        "role": "Originação e desenvolvimento",
+        "img": "/assets/img/cases/botinha-gru.jpg",
+        "logo": "/assets/img/logos/monto.jpg",
+        "featured": true,
+        "text": "Parque logístico e industrial originado e desenvolvido com o grupo Monto.",
+        "rel": "Parceiro"
+      },
+      {
+        "name": "BTS Tetra Pak",
+        "cat": "logistica",
+        "place": "Monte Mor, SP",
+        "scale": "25 mil m² construídos",
+        "partner": "Pátria · Tetra Pak",
+        "role": "Construção Tilt-Up",
+        "img": "/assets/img/cases/bts-tetra-pak.jpg",
+        "logo": "/assets/img/logos/tetra-pak.jpg",
+        "featured": true,
+        "text": "Centro de distribuição built-to-suit para a Tetra Pak, com painéis Tilt-Up e cobertura zip-up. Investidor: Pátria.",
+        "rel": "Clientes"
+      },
+      {
+        "name": "Edifício Plaza JK",
+        "cat": "corporativo",
+        "place": "São Paulo, SP (Itaim Bibi)",
+        "scale": "20 mil m² · 15 pavimentos · AAA",
+        "partner": "Diversos",
+        "role": "Incorporação e construção",
+        "img": "/assets/img/cases/plaza-jk.jpg",
+        "logo": "",
+        "featured": true,
+        "text": "Torre AAA no Itaim Bibi: 30 unidades, 575 m² de área locável por andar e 12 vagas por unidade. Contrato de construção a preço fechado (lump sum).",
+        "rel": "Clientes"
+      },
+      {
+        "name": "Sky Galleria",
+        "cat": "corporativo",
+        "place": "Campinas, SP",
+        "scale": "27 mil m² · 14 pavimentos · LEED Gold",
+        "partner": "Iguatemi",
+        "role": "Incorporação e construção",
+        "img": "/assets/img/cases/sky-galleria.jpg",
+        "logo": "/assets/img/logos/iguatemi.jpg",
+        "featured": true,
+        "text": "Torre AAA anexa ao Iguatemi Campinas, com certificação LEED Gold e 4 unidades de 250 m² por andar. Parceria com o Iguatemi; 100% vendido no pré-lançamento.",
+        "rel": "Parceiro"
+      },
+      {
+        "name": "Sede corporativa Riachuelo",
+        "cat": "corporativo",
+        "place": "Rio de Janeiro, RJ",
+        "scale": "16 mil m² construídos · AAA",
+        "partner": "",
+        "role": "Construção",
+        "img": "/assets/img/cases/sede-rio-riachuelo.jpg",
+        "logo": "",
+        "featured": false,
+        "text": "Sede corporativa de alto padrão: restauro de edifício histórico integrado a nova torre, com estrutura mista de aço e concreto e lajes alveolares.",
+        "rel": ""
+      },
+      {
+        "name": "CD Serra",
+        "cat": "logistica",
+        "place": "Serra, ES",
+        "scale": "37 mil m² construídos",
+        "partner": "",
+        "role": "Construção Tilt-Up",
+        "img": "/assets/img/cases/cd-serra.jpg",
+        "logo": "",
+        "featured": false,
+        "text": "Centro de distribuição e logística com painéis Tilt-Up e piso de alta resistência para 6 tf/m².",
+        "rel": ""
+      },
+      {
+        "name": "Airport Town GRU",
+        "cat": "logistica",
+        "place": "Guarulhos, SP",
+        "scale": "24,7 mil m² construídos",
+        "partner": "",
+        "role": "Construção Tilt-Up",
+        "img": "/assets/img/cases/airport-town-gru.jpg",
+        "logo": "",
+        "featured": false,
+        "text": "Galpão especulativo para locação, com painéis Tilt-Up e piso para 5 tf/m².",
+        "rel": ""
+      },
+      {
+        "name": "CD Jandira I",
+        "cat": "logistica",
+        "place": "Jandira, SP",
+        "scale": "10,7 mil m² construídos",
+        "partner": "",
+        "role": "Construção",
+        "img": "/assets/img/cases/cd-jandira-i.jpg",
+        "logo": "",
+        "featured": false,
+        "text": "Galpão especulativo para locação, com piso em concreto reforçado com fibras para 6 tf/m².",
+        "rel": ""
+      },
+      {
+        "name": "CD Jandira II",
+        "cat": "logistica",
+        "place": "Jandira, SP",
+        "scale": "8,1 mil m² construídos",
+        "partner": "",
+        "role": "Construção Tilt-Up",
+        "img": "/assets/img/cases/cd-jandira-ii.jpg",
+        "logo": "",
+        "featured": false,
+        "text": "Galpão especulativo para locação, com painéis Tilt-Up e piso para 5 tf/m².",
+        "rel": ""
+      },
+      {
+        "name": "Planta Indaiatuba",
+        "cat": "industrial",
+        "place": "Indaiatuba, SP",
+        "scale": "18 mil m² construídos",
+        "partner": "",
+        "role": "Construção Tilt-Up",
+        "img": "/assets/img/cases/planta-indaiatuba.jpg",
+        "logo": "/assets/img/logos/delta.png",
+        "featured": false,
+        "text": "Planta farmacêutica em Tilt-Up, com cobertura zip-up e armazém climatizado.",
+        "rel": "Cliente"
+      },
+      {
+        "name": "Fresenius Jaguariúna",
+        "cat": "industrial",
+        "place": "Jaguariúna, SP",
+        "scale": "12 mil m² construídos",
+        "partner": "Fresenius Kabi",
+        "role": "Construção",
+        "img": "/assets/img/cases/fresenius-jaguariuna.jpg",
+        "logo": "/assets/img/logos/fresenius.png",
+        "featured": false,
+        "text": "Planta farmacêutica com mezaninos em vigas protendidas e armazém climatizado.",
+        "rel": "Cliente"
+      },
+      {
+        "name": "Fresenius Aquiraz",
+        "cat": "industrial",
+        "place": "Aquiraz, CE",
+        "scale": "7,5 mil m² construídos",
+        "partner": "Fresenius Kabi",
+        "role": "Construção Tilt-Up",
+        "img": "/assets/img/cases/fresenius-aquiraz.jpg",
+        "logo": "/assets/img/logos/fresenius.png",
+        "featured": false,
+        "text": "Armazém de produtos acabados com painéis de 18 m e piso para 10 tf/m².",
+        "rel": "Cliente"
+      },
+      {
+        "name": "Lavanderia Maxlav",
+        "cat": "industrial",
+        "place": "Jaguariúna, SP",
+        "scale": "5 mil m² construídos",
+        "partner": "Maxlav",
+        "role": "Construção Tilt-Up",
+        "img": "/assets/img/cases/maxlav.jpg",
+        "logo": "/assets/img/logos/maxlav.png",
+        "featured": false,
+        "text": "Lavanderia hospitalar em painéis Tilt-Up.",
+        "rel": "Cliente"
+      },
+      {
+        "name": "BTS Gomes da Costa",
+        "cat": "industrial",
+        "place": "Itajaí, SC",
+        "scale": "11,2 mil m² construídos",
+        "partner": "Gomes da Costa",
+        "role": "Construção Tilt-Up",
+        "img": "/assets/img/cases/gomes-da-costa.jpg",
+        "logo": "/assets/img/logos/gomes-da-costa.png",
+        "featured": false,
+        "text": "Fábrica de embalagens em painéis Tilt-Up, piso de alta resistência para 6 tf/m² e sistema de piso estaqueado.",
+        "rel": "Cliente"
+      },
+      {
+        "name": "Planta de pescados",
+        "cat": "industrial",
+        "place": "Itajaí, SC",
+        "scale": "10,4 mil m² construídos",
+        "partner": "Gomes da Costa",
+        "role": "Construção Tilt-Up",
+        "img": "/assets/img/cases/planta-pescados.jpg",
+        "logo": "/assets/img/logos/gomes-da-costa.png",
+        "featured": false,
+        "text": "Unidade de processamento de pescados com área refrigerada, piso estaqueado para 6 tf/m² e tratamento por wetland.",
+        "rel": "Cliente"
+      }
+    ],
+    "more_label": "Ver mais projetos",
+    "less_label": "Ver menos",
+    "note": "Seleção de projetos-chave; não representa a totalidade dos projetos executados pelos sócios. Os logos identificam clientes e parceiros dos projetos e pertencem aos respectivos titulares. Áreas construídas e de terreno conforme projeto executivo; MW conforme pareceres de acesso emitidos pelo ONS. Os projetos refletem a experiência dos sócios e das empresas por eles controladas."
+  },
+  "team": {
+    "kicker": "",
+    "title": "General Partners",
+    "lead": "Os General Partners são sócios de todas as áreas de atuação da Aurea Partners. A empresa conta ainda com outros sócios, dedicados a vertentes específicas.",
+    "members": [
+      {
+        "name": "Marcelo Hannud",
+        "role": "",
+        "img": "/assets/img/team/marcelo-hannud.jpg",
+        "email": "marcelo.hannud@aureapartners.com.br",
+        "linkedin": "",
+        "title": "General Partner"
+      },
+      {
+        "name": "Paulo Succar",
+        "role": "",
+        "img": "/assets/img/team/paulo-succar.jpg",
+        "email": "paulo.succar@aureapartners.com.br",
+        "linkedin": "",
+        "title": "General Partner"
+      },
+      {
+        "name": "Carlos Carbone",
+        "role": "",
+        "img": "/assets/img/team/carlos-carbone.jpg",
+        "email": "carlos.carbone@aureapartners.com.br",
+        "linkedin": "",
+        "title": "General Partner"
+      },
+      {
+        "name": "Pedro Hannud",
+        "role": "",
+        "img": "/assets/img/team/pedro-hannud.jpg",
+        "email": "pedro.hannud@aureapartners.com.br",
+        "linkedin": "",
+        "title": "General Partner"
+      }
+    ]
+  },
+  "press": {
+    "kicker": "",
+    "title": "Na mídia",
+    "lead": "Coberturas dos projetos desenvolvidos pelos sócios.",
+    "read_label": "Ler matéria",
+    "items": [
+      {
+        "outlet": "Valor Econômico",
+        "date": "Junho 2026",
+        "title": "Com Diamond e Aurea, Allos dá início a projeto de minicidade em shopping de Campinas",
+        "href": "https://valor.globo.com/empresas/noticia/2026/06/15/com-diamond-e-aurea-allos-da-inicio-a-projeto-de-minicidade-em-shopping-de-campinas.ghtml",
+        "img": "/assets/img/press/valor-jun-2026.jpg"
+      },
+      {
+        "outlet": "SiiLA",
+        "date": "",
+        "title": "Em menos de um ano após entrega, Sky Galleria, em Campinas, atingiu 100% de ocupação",
+        "href": "https://siila.com.br/noticias/menos-ano-entrega-sky-galleria-campinas-atingiu-100-ocupacao/6445",
+        "img": "/assets/img/press/siila-sky-galleria.jpg"
+      },
+      {
+        "outlet": "DCD · Data Center Dynamics",
+        "date": "Janeiro 2025",
+        "title": "Plano de data center de até 800 MW e R$ 5 bilhões em Sumaré, São Paulo",
+        "href": "https://www.datacenterdynamics.com/br/not%C3%ADcias/plano-de-data-center-de-ate-800-mw-e-r-5-bilhoes-em-sumare-sao-paulo/",
+        "img": "/assets/img/press/dcd-jan-2025.jpg"
+      },
+      {
+        "outlet": "BNamericas",
+        "date": "Janeiro 2025",
+        "title": "Os planos da Aurea Finvest para o setor brasileiro de datacenters",
+        "href": "https://www.bnamericas.com/pt/entrevistas/os-planos-da-aurea-finvest-para-o-setor-brasileiro-de-datacenters",
+        "img": "/assets/img/press/bnamericas-jan-2025.jpg"
+      },
+      {
+        "outlet": "Brasil Energia",
+        "date": "Janeiro 2025",
+        "title": "Sumaré vai ter datacenter de 800 MW",
+        "href": "https://brasilenergia.com.br/energia/consumidor/sumare-vai-ter-datacenter-de-800-mw",
+        "img": "/assets/img/press/brasil-energia-2025.jpg"
+      },
+      {
+        "outlet": "DCD · Data Center Dynamics",
+        "date": "Abril 2025",
+        "title": "ANEEL autoriza conexão de três data centers em São Paulo até 2032, totalizando 359 MW",
+        "href": "https://www.datacenterdynamics.com/br/not%C3%ADcias/aneel-autoriza-conex%C3%A3o-de-data-centers-em-s%C3%A3o-paulo-at%C3%A9-2032-totalizando-359-mw/",
+        "img": "/assets/img/press/dcd-abr-2025.jpg"
+      }
+    ],
+    "note": "Parte das matérias foi publicada sob a marca Aurea Finvest. A Aurea se separou da Finvest e dá continuidade aos negócios com os mesmos sócios."
+  },
+  "contact": {
+    "kicker": "",
+    "title": "Contato",
+    "lead": "Proprietários de terrenos, investidores institucionais, ocupantes e operadores podem falar diretamente com os sócios.",
+    "office_label": "Escritório",
+    "address": "Av. Brigadeiro Faria Lima, 2013, 6º andar\nJardim Paulistano · São Paulo, SP · 01452-001 · Brasil",
+    "maps_href": "https://maps.app.goo.gl/VPo8m9wyKSdBYcCd9",
+    "maps_label": "Ver no mapa",
+    "email": "",
+    "phone": "",
+    "linkedin": "",
+    "partners_label": "General Partners"
+  },
+  "footer": {
+    "tagline": "Desenvolvimento imobiliário em data centers, logística e edifícios corporativos.",
+    "legal_title": "Aviso legal",
+    "legal": "Este site foi preparado pela Aurea Desenvolvimento e Participações Ltda. (\"Aurea Partners\") exclusivamente para fins informativos. Não constitui oferta, solicitação ou recomendação de compra ou venda de valores mobiliários, nem proposta vinculante de qualquer transação. As informações sobre projetos, áreas e capacidades refletem a experiência dos sócios e das empresas por eles controladas, incluindo projetos executados antes da formação da Aurea Partners, sob as marcas das empresas que hoje formam o grupo e da Aurea Finvest, e não representam garantia de resultados futuros.",
+    "copyright": "Aurea Desenvolvimento e Participações Ltda. Todos os direitos reservados.",
+    "privacy_label": "Política de privacidade",
+    "privacy_href": "",
+    "top_label": "Voltar ao topo"
+  }
+}
