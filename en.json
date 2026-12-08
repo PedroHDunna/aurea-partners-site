@@ -1,0 +1,665 @@
+{
+  "meta": {
+    "lang": "en",
+    "title": "Aurea Partners — Creating value through real estate",
+    "description": "Aurea Partners develops data centers, logistics facilities and office buildings in Brazil. Our partners bring more than 35 years of experience and 7.4 million m² of developed space.",
+    "lang_switch_label": "PT",
+    "lang_switch_href": "/index.html"
+  },
+  "nav": [
+    {
+      "id": "quem-somos",
+      "label": "About"
+    },
+    {
+      "id": "areas",
+      "label": "Sectors"
+    },
+    {
+      "id": "grupo",
+      "label": "Group"
+    },
+    {
+      "id": "track-record",
+      "label": "Projects"
+    },
+    {
+      "id": "socios",
+      "label": "Partners"
+    },
+    {
+      "id": "midia",
+      "label": "News"
+    },
+    {
+      "id": "contato",
+      "label": "Contact"
+    }
+  ],
+  "hero": {
+    "name": "Aurea Partners",
+    "tagline": "Creating value through real estate.",
+    "sectors": "Data centers · Logistics · Office"
+  },
+  "numbers": {
+    "items": [
+      {
+        "value": "35+",
+        "unit": "years",
+        "label": "Experience",
+        "desc": "of combined partner experience in engineering, construction and real estate development"
+      },
+      {
+        "value": "7.4",
+        "unit": "M m²",
+        "label": "Developed",
+        "desc": "of logistics, industrial and office space"
+      },
+      {
+        "value": "1",
+        "unit": "GW",
+        "label": "Data centers",
+        "desc": "of power capacity sold across four grid connection approvals"
+      },
+      {
+        "value": "R$9B+",
+        "unit": "",
+        "label": "Sales",
+        "desc": "in combined sales from projects the partners originated and developed"
+      }
+    ],
+    "note": "Figures reflect the partners' combined track record."
+  },
+  "about": {
+    "kicker": "",
+    "title": "About us",
+    "lead": "Aurea Partners develops data centers, logistics facilities and office buildings in Brazil. We determine the best use for each site, structure the project and build it with our in-house engineering team.",
+    "what_title": "What we do",
+    "what": [
+      {
+        "title": "We turn land into a product",
+        "text": "We find the highest and best use for each site, then do the work it takes to make it a commercially viable asset."
+      },
+      {
+        "title": "We handle the hard parts",
+        "text": "Permitting, infrastructure, regulatory approvals, engineering, and legal and financial structuring. We take on the complexity that stands between a piece of land and a deal that works."
+      },
+      {
+        "title": "We build it ourselves",
+        "text": "We have been building and developing for more than 30 years. The team that structures a project is the same team that delivers it."
+      },
+      {
+        "title": "We find the right exit",
+        "text": "We sell the finished asset, build to suit, lease it or partner with an institutional investor, depending on the product and the market."
+      }
+    ],
+    "how_kicker": "",
+    "how_title": "Our process",
+    "how": [
+      {
+        "title": "Origination",
+        "text": "We look for land with potential and work out which use makes it most valuable."
+      },
+      {
+        "title": "Feasibility",
+        "text": "We define the product and test whether it works technically, legally and commercially."
+      },
+      {
+        "title": "Structuring",
+        "text": "We secure permits, infrastructure and capital and set up the legal structure, so the land becomes a deal that can close."
+      },
+      {
+        "title": "Development",
+        "text": "Our own team handles design, engineering and construction, from groundbreaking to handover."
+      },
+      {
+        "title": "Exit",
+        "text": "Sale, lease or partnership, depending on the asset and the market."
+      }
+    ]
+  },
+  "sectors": {
+    "kicker": "",
+    "title": "Sectors",
+    "items": [
+      {
+        "key": "data-center",
+        "title": "Data centers",
+        "text": "Powered land: sites with power, a transmission grid connection and permits in place, ready for construction. We have sold 1 GW of power capacity across four grid connection approvals.",
+        "img": "/assets/img/cases/dc-santana-01.jpg"
+      },
+      {
+        "key": "logistica",
+        "title": "Logistics",
+        "text": "Logistics parks and build-to-suit warehouses for institutional investors and tenants including GLP, Prologis, Kinea, Pátria and Tetra Pak. The partners have developed more than 7 million m².",
+        "img": "/assets/img/cases/glp-guarulhos-aerial.jpg"
+      },
+      {
+        "key": "corporativo",
+        "title": "Office",
+        "text": "Class AAA office towers developed and built by the partners in São Paulo, Campinas and Rio de Janeiro.",
+        "img": "/assets/img/cases/sky-galleria.jpg"
+      }
+    ]
+  },
+  "group": {
+    "kicker": "",
+    "title": "The group",
+    "lead": "Aurea Partners brings together the partners' companies and more than 35 years of combined experience in a single real estate development platform.",
+    "parent": {
+      "name": "Aurea Partners",
+      "text": "35+ years of combined partner experience"
+    },
+    "segments": [
+      {
+        "sector": "Logistics",
+        "key": "logistica",
+        "text": "Logistics parks, warehouses and build-to-suit projects for institutional investors and tenants."
+      },
+      {
+        "sector": "Office",
+        "key": "corporativo",
+        "text": "Development and construction of premium office towers."
+      },
+      {
+        "sector": "Data centers",
+        "key": "data-center",
+        "text": "Powered land: sites with power, a grid connection and permits in place, ready for construction."
+      }
+    ],
+    "companies_label": "Group companies",
+    "companies": [
+      {
+        "name": "PIB",
+        "logo": "/assets/img/logos/org-pib.png"
+      },
+      {
+        "name": "Ritz",
+        "logo": "/assets/img/logos/org-ritz.png"
+      },
+      {
+        "name": "Aurea Asset",
+        "logo": "/assets/img/logos/org-aurea-asset.png"
+      }
+    ],
+    "affiliates_label": "Affiliates",
+    "affiliates": [
+      {
+        "name": "Stud Construtora",
+        "logo": "/assets/img/logos/org-stud.png"
+      }
+    ],
+    "note": "Aurea has separated from Finvest and continues the business with the same partners."
+  },
+  "cases": {
+    "kicker": "",
+    "title": "Selected projects",
+    "lead": "A selection of the partners' work across data centers, logistics, industrial and office. In each project, the origination, development or construction was ours; the companies shown are the clients we built for or the partners we worked with.",
+    "filter_all": "All",
+    "filters": [
+      {
+        "key": "data-center",
+        "label": "Data centers"
+      },
+      {
+        "key": "logistica",
+        "label": "Logistics"
+      },
+      {
+        "key": "industrial",
+        "label": "Industrial"
+      },
+      {
+        "key": "corporativo",
+        "label": "Office"
+      }
+    ],
+    "labels": {
+      "scale": "Size",
+      "partner": "Client / partner",
+      "role": "Our role"
+    },
+    "items": [
+      {
+        "name": "Santana 01 Data Center",
+        "cat": "data-center",
+        "place": "Santana de Parnaíba, SP",
+        "scale": "200 MW · 153,000 m² site · 230 kV",
+        "partner": "Tecto Data Centers",
+        "role": "Development and sale",
+        "img": "/assets/img/cases/dc-santana-01.jpg",
+        "logo": "",
+        "featured": true,
+        "text": "Powered land for a hyperscale data center in the São Paulo metro area's Cloud Zone. At the time, it was the second-largest data center project in Brazil. We secured every permit and approval, along with the grid connection, in about two years, starting in 2023 and closing the sale in the fourth quarter of 2024. The buyer took over the grid connection approval, the transmission use agreement and the related guarantees.",
+        "rel": "Buyer"
+      },
+      {
+        "name": "Sumaré power SPVs",
+        "cat": "data-center",
+        "place": "Sumaré, SP",
+        "scale": "800 MW · three grid connection approvals (300, 300 and 200 MW)",
+        "partner": "",
+        "role": "Sale of the power SPVs",
+        "img": "/assets/img/cases/sumare.jpg",
+        "logo": "",
+        "featured": true,
+        "text": "The largest cluster of grid connection approvals in Brazil, next to the Sumaré substation in the Campinas Cloud Zone. The sites connect directly to the transmission grid, their grid access is secured through the transition to Brazil's new access rules (PNAST), and the land is under exclusive control with compatible zoning. The power rights were sold separately from the land, about two years after origination.",
+        "rel": ""
+      },
+      {
+        "name": "GLP Guarulhos I",
+        "cat": "logistica",
+        "place": "Guarulhos, SP",
+        "scale": "426,000 m² built · 1.2 million m² site",
+        "partner": "GLP",
+        "role": "Origination and development",
+        "img": "/assets/img/cases/glp-guarulhos-i.jpg",
+        "logo": "/assets/img/logos/glp.jpg",
+        "featured": true,
+        "text": "Originated for the Succar family, later owned by Prosperitas and now by GLP.",
+        "rel": "Client"
+      },
+      {
+        "name": "GLP Guarulhos II",
+        "cat": "logistica",
+        "place": "Guarulhos, SP",
+        "scale": "514,000 m² built · 1.2 million m² site",
+        "partner": "GLP",
+        "role": "Origination and development",
+        "img": "/assets/img/cases/glp-guarulhos-ii.jpg",
+        "logo": "/assets/img/logos/glp.jpg",
+        "featured": true,
+        "text": "Origination and development advisory for GLP, from raw land to an operating logistics park.",
+        "rel": "Client"
+      },
+      {
+        "name": "GLP Campinas",
+        "cat": "logistica",
+        "place": "Campinas, SP",
+        "scale": "182,000 m² built · 460,000 m² site",
+        "partner": "GLP",
+        "role": "Origination and development",
+        "img": "/assets/img/cases/glp-campinas.jpg",
+        "logo": "/assets/img/logos/glp.jpg",
+        "featured": true,
+        "text": "Logistics and industrial park originated for Prosperitas, now owned by GLP.",
+        "rel": "Client"
+      },
+      {
+        "name": "LOGRA São Bernardo (former Ford plant)",
+        "cat": "logistica",
+        "place": "São Bernardo do Campo, SP",
+        "scale": "~517,000 m² built · 1.08 million m² site",
+        "partner": "BTG Pactual · Credit Suisse",
+        "role": "Acquisition, structuring and sale",
+        "img": "/assets/img/cases/logra-sbc.jpg",
+        "logo": "/assets/img/logos/btg.jpg",
+        "featured": true,
+        "text": "Conversion of the former Ford plant into a logistics and industrial park. Acquired, structured and sold within three years, in partnership with BTG Pactual and Credit Suisse.",
+        "rel": "Partners"
+      },
+      {
+        "name": "Prologis Araçariguama",
+        "cat": "logistica",
+        "place": "Araçariguama, SP",
+        "scale": "154,000 m² (Pernambucanas build-to-suit plus spec warehouse)",
+        "partner": "Prologis",
+        "role": "Tilt-up construction",
+        "img": "/assets/img/cases/prologis-aracariguama.jpg",
+        "logo": "/assets/img/logos/prologis.jpg",
+        "featured": true,
+        "text": "A 99,471 m² build-to-suit facility with tilt-up concrete panels and floors rated for 5 to 8 metric tons per m², plus a 54,488 m² LEED-certified spec warehouse.",
+        "rel": "Client"
+      },
+      {
+        "name": "K-Log Guarulhos",
+        "cat": "logistica",
+        "place": "Guarulhos, SP",
+        "scale": "98,000 m² built · 154,000 m² site",
+        "partner": "Kinea",
+        "role": "Origination and development",
+        "img": "/assets/img/cases/k-log-guarulhos.jpg",
+        "logo": "/assets/img/logos/kinea.jpg",
+        "featured": true,
+        "text": "Logistics and industrial park originated and developed for Kinea.",
+        "rel": "Client"
+      },
+      {
+        "name": "Aurea Extrema I",
+        "cat": "logistica",
+        "place": "Extrema, MG",
+        "scale": "96,000 m² built · 260,000 m² site",
+        "partner": "Modal · Cy.Capital",
+        "role": "Development",
+        "img": "/assets/img/cases/aurea-extrema-i.jpg",
+        "logo": "/assets/img/logos/modal.jpg",
+        "featured": true,
+        "text": "Distribution center in Extrema, the main logistics hub in southern Minas Gerais, developed by Aurea Asset with Modal and Cy.Capital.",
+        "rel": "Partners"
+      },
+      {
+        "name": "Aurea Dutra 213",
+        "cat": "logistica",
+        "place": "Guarulhos, SP",
+        "scale": "43,000 m² built · 74,000 m² site",
+        "partner": "Modal · Cy.Capital",
+        "role": "Development",
+        "img": "/assets/img/cases/aurea-dutra-213.jpg",
+        "logo": "/assets/img/logos/modal.jpg",
+        "featured": true,
+        "text": "Distribution center at km 213 of the Dutra highway, developed by Aurea Asset with Modal and Cy.Capital.",
+        "rel": "Partners"
+      },
+      {
+        "name": "Botinha GRU",
+        "cat": "logistica",
+        "place": "Guarulhos, SP",
+        "scale": "37,000 m² built · 109,000 m² site",
+        "partner": "Monto",
+        "role": "Origination and development",
+        "img": "/assets/img/cases/botinha-gru.jpg",
+        "logo": "/assets/img/logos/monto.jpg",
+        "featured": true,
+        "text": "Logistics and industrial park originated and developed with the Monto group.",
+        "rel": "Partner"
+      },
+      {
+        "name": "Tetra Pak build-to-suit",
+        "cat": "logistica",
+        "place": "Monte Mor, SP",
+        "scale": "25,000 m² built",
+        "partner": "Pátria · Tetra Pak",
+        "role": "Tilt-up construction",
+        "img": "/assets/img/cases/bts-tetra-pak.jpg",
+        "logo": "/assets/img/logos/tetra-pak.jpg",
+        "featured": true,
+        "text": "Build-to-suit distribution center for Tetra Pak, with tilt-up panels and a standing-seam metal roof. Owned by Pátria.",
+        "rel": "Clients"
+      },
+      {
+        "name": "Plaza JK",
+        "cat": "corporativo",
+        "place": "São Paulo, SP (Itaim Bibi)",
+        "scale": "20,000 m² · 15 floors · Class AAA",
+        "partner": "Various",
+        "role": "Development and construction",
+        "img": "/assets/img/cases/plaza-jk.jpg",
+        "logo": "",
+        "featured": true,
+        "text": "Class AAA office tower in Itaim Bibi with 30 units, 575 m² of leasable space per floor and 12 parking spaces per unit. Built under a lump-sum contract.",
+        "rel": "Clients"
+      },
+      {
+        "name": "Sky Galleria",
+        "cat": "corporativo",
+        "place": "Campinas, SP",
+        "scale": "27,000 m² · 14 floors · LEED Gold",
+        "partner": "Iguatemi",
+        "role": "Development and construction",
+        "img": "/assets/img/cases/sky-galleria.jpg",
+        "logo": "/assets/img/logos/iguatemi.jpg",
+        "featured": true,
+        "text": "Class AAA, LEED Gold office tower connected to the Iguatemi Campinas mall, with four 250 m² units per floor. Developed in partnership with Iguatemi and fully sold before launch.",
+        "rel": "Partner"
+      },
+      {
+        "name": "Riachuelo headquarters",
+        "cat": "corporativo",
+        "place": "Rio de Janeiro, RJ",
+        "scale": "16,000 m² built · Class AAA",
+        "partner": "",
+        "role": "Construction",
+        "img": "/assets/img/cases/sede-rio-riachuelo.jpg",
+        "logo": "",
+        "featured": false,
+        "text": "Premium corporate headquarters that combines a restored historic building with a new tower, built with a composite steel and concrete structure and hollow-core slabs.",
+        "rel": ""
+      },
+      {
+        "name": "Serra Distribution Center",
+        "cat": "logistica",
+        "place": "Serra, ES",
+        "scale": "37,000 m² built",
+        "partner": "",
+        "role": "Tilt-up construction",
+        "img": "/assets/img/cases/cd-serra.jpg",
+        "logo": "",
+        "featured": false,
+        "text": "Distribution and logistics center with tilt-up panels and a heavy-duty floor rated for 6 metric tons per m².",
+        "rel": ""
+      },
+      {
+        "name": "Airport Town GRU",
+        "cat": "logistica",
+        "place": "Guarulhos, SP",
+        "scale": "24,700 m² built",
+        "partner": "",
+        "role": "Tilt-up construction",
+        "img": "/assets/img/cases/airport-town-gru.jpg",
+        "logo": "",
+        "featured": false,
+        "text": "Spec warehouse built for lease, with tilt-up panels and a floor rated for 5 metric tons per m².",
+        "rel": ""
+      },
+      {
+        "name": "Jandira Distribution Center I",
+        "cat": "logistica",
+        "place": "Jandira, SP",
+        "scale": "10,700 m² built",
+        "partner": "",
+        "role": "Construction",
+        "img": "/assets/img/cases/cd-jandira-i.jpg",
+        "logo": "",
+        "featured": false,
+        "text": "Spec warehouse built for lease, with a fiber-reinforced concrete floor rated for 6 metric tons per m².",
+        "rel": ""
+      },
+      {
+        "name": "Jandira Distribution Center II",
+        "cat": "logistica",
+        "place": "Jandira, SP",
+        "scale": "8,100 m² built",
+        "partner": "",
+        "role": "Tilt-up construction",
+        "img": "/assets/img/cases/cd-jandira-ii.jpg",
+        "logo": "",
+        "featured": false,
+        "text": "Spec warehouse built for lease, with tilt-up panels and a floor rated for 5 metric tons per m².",
+        "rel": ""
+      },
+      {
+        "name": "Indaiatuba plant",
+        "cat": "industrial",
+        "place": "Indaiatuba, SP",
+        "scale": "18,000 m² built",
+        "partner": "",
+        "role": "Tilt-up construction",
+        "img": "/assets/img/cases/planta-indaiatuba.jpg",
+        "logo": "/assets/img/logos/delta.png",
+        "featured": false,
+        "text": "Pharmaceutical plant built with tilt-up panels, a standing-seam metal roof and a climate-controlled warehouse.",
+        "rel": "Client"
+      },
+      {
+        "name": "Fresenius Jaguariúna",
+        "cat": "industrial",
+        "place": "Jaguariúna, SP",
+        "scale": "12,000 m² built",
+        "partner": "Fresenius Kabi",
+        "role": "Construction",
+        "img": "/assets/img/cases/fresenius-jaguariuna.jpg",
+        "logo": "/assets/img/logos/fresenius.png",
+        "featured": false,
+        "text": "Pharmaceutical plant with post-tensioned mezzanine beams and a climate-controlled warehouse.",
+        "rel": "Client"
+      },
+      {
+        "name": "Fresenius Aquiraz",
+        "cat": "industrial",
+        "place": "Aquiraz, CE",
+        "scale": "7,500 m² built",
+        "partner": "Fresenius Kabi",
+        "role": "Tilt-up construction",
+        "img": "/assets/img/cases/fresenius-aquiraz.jpg",
+        "logo": "/assets/img/logos/fresenius.png",
+        "featured": false,
+        "text": "Finished goods warehouse with 18-meter tilt-up panels and a floor rated for 10 metric tons per m².",
+        "rel": "Client"
+      },
+      {
+        "name": "Maxlav laundry facility",
+        "cat": "industrial",
+        "place": "Jaguariúna, SP",
+        "scale": "5,000 m² built",
+        "partner": "Maxlav",
+        "role": "Tilt-up construction",
+        "img": "/assets/img/cases/maxlav.jpg",
+        "logo": "/assets/img/logos/maxlav.png",
+        "featured": false,
+        "text": "Hospital laundry facility built with tilt-up panels.",
+        "rel": "Client"
+      },
+      {
+        "name": "Gomes da Costa build-to-suit",
+        "cat": "industrial",
+        "place": "Itajaí, SC",
+        "scale": "11,200 m² built",
+        "partner": "Gomes da Costa",
+        "role": "Tilt-up construction",
+        "img": "/assets/img/cases/gomes-da-costa.jpg",
+        "logo": "/assets/img/logos/gomes-da-costa.png",
+        "featured": false,
+        "text": "Packaging plant with tilt-up panels, a heavy-duty floor rated for 6 metric tons per m² and a pile-supported slab.",
+        "rel": "Client"
+      },
+      {
+        "name": "Seafood processing plant",
+        "cat": "industrial",
+        "place": "Itajaí, SC",
+        "scale": "10,400 m² built",
+        "partner": "Gomes da Costa",
+        "role": "Tilt-up construction",
+        "img": "/assets/img/cases/planta-pescados.jpg",
+        "logo": "/assets/img/logos/gomes-da-costa.png",
+        "featured": false,
+        "text": "Seafood processing plant with cold storage, a pile-supported slab rated for 6 metric tons per m² and constructed-wetland wastewater treatment.",
+        "rel": "Client"
+      }
+    ],
+    "more_label": "Show more projects",
+    "less_label": "Show fewer",
+    "note": "This is a selection and does not include every project the partners have delivered. Logos identify project clients and partners and belong to their respective owners. Building and site areas are taken from construction drawings; MW figures are taken from the grid connection approvals issued by ONS, Brazil's grid operator. Projects reflect the experience of the partners and the companies they control."
+  },
+  "team": {
+    "kicker": "",
+    "title": "General Partners",
+    "lead": "The General Partners are partners in every Aurea Partners business line. The firm also has partners who focus on a single business line.",
+    "members": [
+      {
+        "name": "Marcelo Hannud",
+        "role": "",
+        "img": "/assets/img/team/marcelo-hannud.jpg",
+        "email": "marcelo.hannud@aureapartners.com.br",
+        "linkedin": "",
+        "title": "General Partner"
+      },
+      {
+        "name": "Paulo Succar",
+        "role": "",
+        "img": "/assets/img/team/paulo-succar.jpg",
+        "email": "paulo.succar@aureapartners.com.br",
+        "linkedin": "",
+        "title": "General Partner"
+      },
+      {
+        "name": "Carlos Carbone",
+        "role": "",
+        "img": "/assets/img/team/carlos-carbone.jpg",
+        "email": "carlos.carbone@aureapartners.com.br",
+        "linkedin": "",
+        "title": "General Partner"
+      },
+      {
+        "name": "Pedro Hannud",
+        "role": "",
+        "img": "/assets/img/team/pedro-hannud.jpg",
+        "email": "pedro.hannud@aureapartners.com.br",
+        "linkedin": "",
+        "title": "General Partner"
+      }
+    ]
+  },
+  "press": {
+    "kicker": "",
+    "title": "In the news",
+    "lead": "Press coverage of the partners' projects.",
+    "read_label": "Read the article",
+    "items": [
+      {
+        "outlet": "Valor Econômico",
+        "date": "June 2026",
+        "title": "Allos teams up with Diamond and Aurea to launch a mini-city at its Campinas mall",
+        "href": "https://valor.globo.com/empresas/noticia/2026/06/15/com-diamond-e-aurea-allos-da-inicio-a-projeto-de-minicidade-em-shopping-de-campinas.ghtml",
+        "img": "/assets/img/press/valor-jun-2026.jpg"
+      },
+      {
+        "outlet": "SiiLA",
+        "date": "",
+        "title": "Sky Galleria in Campinas fully leased less than a year after delivery",
+        "href": "https://siila.com.br/noticias/menos-ano-entrega-sky-galleria-campinas-atingiu-100-ocupacao/6445",
+        "img": "/assets/img/press/siila-sky-galleria.jpg"
+      },
+      {
+        "outlet": "DCD · Data Center Dynamics",
+        "date": "January 2025",
+        "title": "Plans for a data center of up to 800 MW and R$5 billion in Sumaré, São Paulo",
+        "href": "https://www.datacenterdynamics.com/br/not%C3%ADcias/plano-de-data-center-de-ate-800-mw-e-r-5-bilhoes-em-sumare-sao-paulo/",
+        "img": "/assets/img/press/dcd-jan-2025.jpg"
+      },
+      {
+        "outlet": "BNamericas",
+        "date": "January 2025",
+        "title": "Aurea Finvest's plans for Brazil's data center sector",
+        "href": "https://www.bnamericas.com/pt/entrevistas/os-planos-da-aurea-finvest-para-o-setor-brasileiro-de-datacenters",
+        "img": "/assets/img/press/bnamericas-jan-2025.jpg"
+      },
+      {
+        "outlet": "Brasil Energia",
+        "date": "January 2025",
+        "title": "Sumaré to get an 800 MW data center",
+        "href": "https://brasilenergia.com.br/energia/consumidor/sumare-vai-ter-datacenter-de-800-mw",
+        "img": "/assets/img/press/brasil-energia-2025.jpg"
+      },
+      {
+        "outlet": "DCD · Data Center Dynamics",
+        "date": "April 2025",
+        "title": "Brazil's power regulator approves 359 MW of new grid capacity for data centers in São Paulo",
+        "href": "https://www.datacenterdynamics.com/en/news/brazils-power-regulator-approves-359mw-of-new-grid-capacity-for-data-centers-in-s%C3%A3o-paulo",
+        "img": "/assets/img/press/dcd-abr-2025.jpg"
+      }
+    ],
+    "note": "Some of these articles were published under the Aurea Finvest name. Aurea has since separated from Finvest and continues the business with the same partners."
+  },
+  "contact": {
+    "kicker": "",
+    "title": "Contact",
+    "lead": "Landowners, institutional investors, tenants and operators are welcome to contact the partners directly.",
+    "office_label": "Office",
+    "address": "Av. Brigadeiro Faria Lima, 2013, 6th floor\nJardim Paulistano · São Paulo, SP 01452-001 · Brazil",
+    "maps_href": "https://maps.app.goo.gl/VPo8m9wyKSdBYcCd9",
+    "maps_label": "View on map",
+    "email": "",
+    "phone": "",
+    "linkedin": "",
+    "partners_label": "General Partners"
+  },
+  "footer": {
+    "tagline": "Real estate development in data centers, logistics and office.",
+    "legal_title": "Legal notice",
+    "legal": "This website was prepared by Aurea Desenvolvimento e Participações Ltda. (\"Aurea Partners\") for informational purposes only. It is not an offer, solicitation or recommendation to buy or sell securities, and it is not a binding proposal for any transaction. Information about projects, areas and capacity reflects the experience of the partners and the companies they control, including projects completed before Aurea Partners was formed, under the names of the companies that now make up the group and of Aurea Finvest. Past performance does not guarantee future results.",
+    "copyright": "Aurea Desenvolvimento e Participações Ltda. All rights reserved.",
+    "privacy_label": "Privacy policy",
+    "privacy_href": "",
+    "top_label": "Back to top"
+  }
+}
